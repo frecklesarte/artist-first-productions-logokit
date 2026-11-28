@@ -1,0 +1,10 @@
+# start of git attributes for LFS
+# blender files
+*.blend filter=lfs diff=lfs merge=lfs -text
+# media files
+*.kra
+*.psd
+*.exr
+*.svg
+*.png
+*.jpg
